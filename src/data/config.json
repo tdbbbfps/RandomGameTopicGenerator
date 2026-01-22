@@ -1,0 +1,40 @@
+{
+    "provider_map": {
+        "google_genai": {
+            "label": "Google GenAI",
+            "api_key_name": "GOOGLE_API_KEY",
+            "models": [
+                "gemini-2.5-flash-lite",
+                "gemini-2.5-flash"
+            ]
+        }
+    },
+    "model_provider": "google_genai",
+    "model_name": "gemini-2.5-flash-lite",
+    "elements_to_generate": 4,
+    "genres_to_generate": 2,
+    "creativity_level": 0,
+    "genres": [
+        "平台跳躍遊戲",
+        "類銀河戰士惡魔城",
+        "橫向卷軸/清版動作遊戲",
+        "雙搖桿射擊",
+        "彈幕射擊",
+        "競速遊戲",
+        "潛行遊戲",
+        "節奏遊戲",
+        "地牢/迷宮探索",
+        "角色扮演",
+        "卡牌構築",
+        "即時戰略",
+        "戰棋/回合制戰鬥遊戲",
+        "經營模擬",
+        "塔防遊戲",
+        "放置遊戲",
+        "益智遊戲",
+        "類倖存者遊戲",
+        "Roguelike/Roguelite",
+        "模擬遊戲",
+        "物理模擬"
+    ]
+}
